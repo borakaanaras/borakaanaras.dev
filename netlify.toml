@@ -3,3 +3,7 @@
 [build]
   publish = "."
   command = "echo 'static site, no build step'"
+
+[build.environment]
+  # Proje eskiden Next.js olduğu için Netlify Next.js eklentisini otomatik çalıştırıyor; atla.
+  NETLIFY_NEXT_PLUGIN_SKIP = "true"
