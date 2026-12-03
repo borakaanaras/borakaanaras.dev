@@ -1,7 +1,7 @@
     <section class="hero">
       <div class="container narrow">
         <p class="eyebrow">[[Merhaba, ben Bora 👋||Hi, I'm Bora 👋]]</p>
-        <h1>[[Kullanıcı odaklı||Designing]]<br /><span class="typed" data-words='["arayüzler","mobil uygulamalar","web deneyimleri","markalar"]' data-words-en='["interfaces","mobile apps","web experiences","brands"]'>arayüzler</span><span class="cursor" aria-hidden="true"></span><br />[[tasarlıyorum.||people enjoy.]]</h1>
+        <h1>[[Kullanıcı odaklı||Building]]<br /><span class="typed" data-words='["arayüzler","mobil uygulamalar","web deneyimleri","markalar"]' data-words-en='["interfaces","mobile apps","web experiences","brands"]'>arayüzler</span><span class="cursor" aria-hidden="true"></span><br />[[üretiyorum.||people enjoy.]]</h1>
         <p>[[Yazılım geliştirme ile e-ticaret operasyonunu bir araya getiriyorum; mobil uygulamalardan kendi giyim markama kadar.||I bring software development and e-commerce operations together, from mobile apps to my own clothing brand.]]</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="./blog.html"><span class="arr">{{i:arrow-right}}</span><span class="lbl">[[Tüm Yazıları Gör||See All Posts]]</span></a>
