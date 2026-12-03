@@ -1,0 +1,39 @@
+    <section class="page-head">
+      <div class="container narrow">
+        <h1>[[İletişim||Contact]]</h1>
+        <p>[[Proje, iş birliği ya da sadece sohbet için bana yazabilirsin||Write to me about a project, a collaboration or just to say hi]]</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container contact">
+        <div class="contact-list reveal">
+          <a class="card contact-item" href="mailto:borakaanaras@gmail.com">{{i:mail}}<div><small>[[E-posta||Email]]</small><span>borakaanaras@gmail.com</span></div></a>
+          <a class="card contact-item" href="https://linkedin.com/in/borakaanaras" target="_blank" rel="noopener">{{i:linkedin}}<div><small>LinkedIn</small><span>linkedin.com/in/borakaanaras</span></div></a>
+          <a class="card contact-item" href="https://github.com/borakaanaras" target="_blank" rel="noopener">{{i:github}}<div><small>GitHub</small><span>github.com/borakaanaras</span></div></a>
+          <div class="card contact-item">{{i:pin}}<div><small>[[Konum||Location]]</small><span>[[İzmir, Türkiye||Izmir, Türkiye]]</span></div></div>
+        </div>
+
+        <form class="card form reveal" action="https://formspree.io/f/mdkpwrjw" method="POST">
+          <div class="form-row">
+            <div class="field">
+              <label for="ad">[[Adınız||Your name]]</label>
+              <input id="ad" type="text" name="Ad" placeholder="Burhan Altıntop" data-en-placeholder="John Appleseed" required />
+            </div>
+            <div class="field">
+              <label for="eposta">[[E-posta adresiniz||Your email]]</label>
+              <input id="eposta" type="email" name="e-mail" placeholder="yakisikli_serdar@ornek.com" data-en-placeholder="handsome_john@example.com" required />
+            </div>
+          </div>
+          <div class="field">
+            <label for="konu">[[Konu||Subject]]</label>
+            <input id="konu" type="text" name="Konu" placeholder="örn. evlilik teklifi" data-en-placeholder="e.g. a marriage proposal" required />
+          </div>
+          <div class="field">
+            <label for="mesaj">[[Mesajınız||Your message]]</label>
+            <textarea id="mesaj" name="message" rows="6" placeholder="Mesajınızı buraya yazın..." data-en-placeholder="Write your message here..." required></textarea>
+          </div>
+          <div><button type="submit" class="btn btn-primary"><span class="arr">{{i:send}}</span><span class="lbl">[[Mesaj Gönder||Send Message]]</span></button></div>
+        </form>
+      </div>
+    </section>

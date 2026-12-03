@@ -1,0 +1,28 @@
+    <section class="page-head">
+      <div class="container narrow">
+        <h1>Blog</h1>
+        <p>[[Mobil geliştirme, entegrasyonlar, e-ticaret ve ERP üzerine sahada öğrendiklerim||What I've learned in practice about mobile development, integrations, e-commerce and ERP]]</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="blog-tools">
+          <div class="search">
+            {{i:search}}
+            <input type="search" placeholder="Yazıları ara..." data-en-placeholder="Search posts..." aria-label="Yazıları ara" data-en-aria-label="Search posts" />
+          </div>
+          <div class="filters">
+            <button type="button" class="on" data-filter="all">[[Tümü||All]]</button>
+            <button type="button" data-filter="mobile">[[Mobil||Mobile]]</button>
+            <button type="button" data-filter="web">Web &amp; Backend</button>
+            <button type="button" data-filter="commerce">[[E-Ticaret||E-Commerce]]</button>
+            <button type="button" data-filter="erp">ERP &amp; IT</button>
+          </div>
+        </div>
+        <div class="grid grid-3" data-posts>
+{{POSTS_ALL}}
+        </div>
+        <p class="empty">[[Aramana uygun yazı bulunamadı.||No posts match your search.]]</p>
+      </div>
+    </section>

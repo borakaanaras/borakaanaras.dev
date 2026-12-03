@@ -1,0 +1,5 @@
+# Statik site: derleme yok, kök klasör doğrudan yayınlanır.
+# Sayfaları değiştirmek için: python3 _kaynak/build.py .  (sonra commit + push)
+[build]
+  publish = "."
+  command = "echo 'static site, no build step'"

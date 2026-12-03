@@ -1,0 +1,11 @@
+# Eski Next.js sitesinin adresleri -> yeni sayfalar
+/tr                /index.html     301
+/en                /index.html     301
+/tr/projects       /projects.html  301
+/en/projects       /projects.html  301
+/tr/aboutme        /aboutme.html   301
+/en/aboutme        /aboutme.html   301
+/tr/contact        /contact.html   301
+/en/contact        /contact.html   301
+/tr/*              /index.html     301
+/en/*              /index.html     301

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-en="{{TITLE_EN}}">{{TITLE}}</title>
+  <meta name="description" content="{{DESC}}" data-en-content="{{DESC_EN}}" />
+  <meta name="theme-color" content="#000000" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./favicon_io/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="./favicon_io/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="./favicon_io/favicon-16x16.png" />
+  <link rel="stylesheet" href="./assets/style.css?v=10" />
+  <script src="./assets/main.js?v=10"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="./index.html" class="logo" aria-label="Ana Sayfa" data-en-aria-label="Home">
+        {{i:terminal}}
+        <span>borakaanaras</span>
+      </a>
+      <div class="nav-right">
+        <nav aria-label="Ana menü" data-en-aria-label="Main menu">
+          <ul class="nav-links">
+            <li><a href="./index.html">[[Ana Sayfa||Home]]</a></li>
+            <li><a href="./blog.html">Blog</a></li>
+            <li><a href="./projects.html">[[Projeler||Projects]]</a></li>
+            <li><a href="./aboutme.html">[[Hakkımda||About]]</a></li>
+            <li><a href="./contact.html">[[İletişim||Contact]]</a></li>
+          </ul>
+        </nav>
+        <div class="nav-tools">
+          <div class="lang-switch" role="group" aria-label="Dil" data-en-aria-label="Language">
+            <button type="button" data-lang="tr" aria-label="Türkçe" data-en-aria-label="Turkish">TR</button>
+            <span class="sep">/</span>
+            <button type="button" data-lang="en" aria-label="İngilizce" data-en-aria-label="English">EN</button>
+          </div>
+          <button class="icon-btn theme-toggle" type="button" aria-label="Temayı değiştir" data-en-aria-label="Toggle theme">
+            {{i:sun}}{{i:moon}}
+          </button>
+          <button class="icon-btn menu-btn" type="button" aria-label="Menüyü aç" data-en-aria-label="Open menu" aria-expanded="false">
+            {{i:menu}}
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>

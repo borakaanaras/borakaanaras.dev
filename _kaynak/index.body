@@ -1,0 +1,74 @@
+    <section class="hero">
+      <div class="container narrow">
+        <p class="eyebrow">[[Merhaba, ben Bora 👋||Hi, I'm Bora 👋]]</p>
+        <h1>[[Kullanıcı odaklı||Designing]]<br /><span class="typed" data-words='["arayüzler","mobil uygulamalar","web deneyimleri","markalar"]' data-words-en='["interfaces","mobile apps","web experiences","brands"]'>arayüzler</span><span class="cursor" aria-hidden="true"></span><br />[[tasarlıyorum.||people enjoy.]]</h1>
+        <p>[[Yazılım geliştirme ile e-ticaret operasyonunu bir araya getiriyorum; mobil uygulamalardan kendi giyim markama kadar.||I bring software development and e-commerce operations together, from mobile apps to my own clothing brand.]]</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="./blog.html"><span class="arr">{{i:arrow-right}}</span><span class="lbl">[[Tüm Yazıları Gör||See All Posts]]</span></a>
+          <a class="btn btn-outline" href="./aboutme.html"><span class="arr">{{i:arrow-right}}</span><span class="lbl">[[Hakkımda||About Me]]</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-row reveal">
+          <h2>[[Uygulamalarım||My Apps]]</h2>
+        </div>
+        <div class="apps">
+          <div class="app reveal">
+            <img class="app-icon" src="./images/onearth-icon.jpg" alt="On Earth." />
+            <div>
+              <h3>On Earth.</h3>
+              <p>[[Türkiye ve dünyadan şehirleri keşfetmeni sağlayan kapsamlı bir şehir rehberi. Şehirlerin tarihi, kültürü, yemekleri ve gezilecek yerleri hakkında detaylı bilgiler sunar. Keşfet, kaydet, tecrübe et!||A comprehensive city guide for exploring cities in Türkiye and around the world, with detailed information on their history, culture, food and sights. Explore, save, experience!]]</p>
+              <div class="app-links">
+                <a href="https://apps.apple.com/tr/app/on-earth/id6753124126?l=tr" target="_blank" rel="noopener">App Store {{i:external}}</a>
+                <a href="https://github.com/borakaanaras/On-Earth" target="_blank" rel="noopener">{{i:github}}GitHub</a>
+              </div>
+            </div>
+          </div>
+          <div class="app reveal">
+            <img class="app-icon" src="./images/ondate-icon.png" alt="On Date." />
+            <div>
+              <h3>On Date. <span class="pill accent">Beta</span></h3>
+              <p>[[Yakınındaki sosyal etkinlikleri keşfetmeni, etkinliklere katılmanı ve benzer ilgi alanlarına sahip kişilerle eşleşmeni sağlayan mobil uygulama. Şu an beta aşamasında; TestFlight üzerinden deneyebilirsin.||A mobile app for discovering social events nearby, joining them and matching with people who share your interests. It's in beta right now, and you can try it on TestFlight.]]</p>
+              <div class="app-links">
+                <a href="https://testflight.apple.com/join/ya91xVwt" target="_blank" rel="noopener">TestFlight {{i:external}}</a>
+                <a href="https://github.com/borakaanaras/ondate" target="_blank" rel="noopener">{{i:github}}GitHub</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-row reveal">
+          <h2>[[Projelerim||My Projects]]</h2>
+          <a class="link-arrow" href="./projects.html">[[Tümünü Gör||See All]] {{i:arrow-right}}</a>
+        </div>
+        <div class="apps">
+          <div class="app reveal">
+            <img class="app-icon" src="./images/duckandpuff-icon.png" alt="Duck&amp;Puff" />
+            <div>
+              <h3>Duck&amp;Puff <span class="pill">[[Giyim Markası||Clothing Brand]]</span></h3>
+              <p>[[Kurucusu olduğum giyim markası. Kumaş tedariğinden atölye üretimine, Shopier mağazasından Meta ve Google reklamlarına kadar tüm operasyonu uçtan uca yönetiyorum.||The clothing brand I founded. I run the whole operation end to end, from fabric sourcing and workshop production to the Shopier store and Meta and Google ads.]]</p>
+              <div class="app-links"><a href="https://www.behance.net/gallery/255059801/Duck-Puff-Portfolio" target="_blank" rel="noopener">{{i:behance}}[[Marka Portfolyosu||Brand Portfolio]]</a><a href="https://www.instagram.com/duckandpuff/" target="_blank" rel="noopener">{{i:instagram}}Instagram</a></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-row reveal">
+          <h2>[[Son Yazılar||Latest Posts]]</h2>
+          <a class="link-arrow" href="./blog.html">[[Tüm Yazıları Gör||See All Posts]] {{i:arrow-right}}</a>
+        </div>
+        <div class="grid grid-3">
+{{POSTS_HOME}}
+        </div>
+      </div>
+    </section>

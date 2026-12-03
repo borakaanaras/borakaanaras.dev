@@ -1,0 +1,174 @@
+    <section class="page-head">
+      <div class="container narrow">
+        <h1>[[Hakkımda||About]]</h1>
+        <p>[[Yazılım geliştirme ile e-ticaret operasyonunu bir araya getiriyorum||I bring software development and e-commerce operations together]]</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container about">
+        <div class="reveal">
+          <h2>Bora Kaan Aras</h2>
+          <p class="role">[[Yazılım Geliştirici &amp; E-Ticaret Girişimcisi||Software Developer &amp; E-Commerce Founder]]</p>
+          <div class="about-text">
+            <p>[[Ben Bora. <span class="hl">Yönetim Bilişim Sistemleri</span> mezunuyum ve Bakırçay Üniversitesi'nde Akıllı Sistemler Mühendisliği yüksek lisansı yapıyorum. Yazılımı ve iş süreçlerini aynı masada buluşturmayı seviyorum.||I'm Bora. I graduated in <span class="hl">Management Information Systems</span> and I'm doing a master's in Intelligent Systems Engineering at Bakırçay University. I like bringing software and business processes to the same table.]]</p>
+            <p>[[2024'ten beri <span class="hl">React, React Native ve Firebase</span> ile freelance mobil ve web uygulamaları geliştiriyorum. Front-end'den veritabanı ve API entegrasyonlarına, App Store yayın sürecinden beta geri bildirimlerinin analizine kadar işin tamamında yer alıyorum.||Since 2024 I've been building mobile and web apps as a freelancer with <span class="hl">React, React Native and Firebase</span>. I work on the whole thing, from the front end to database and API integrations, and from App Store releases to analysing beta feedback.]]</p>
+            <p>[[Kurucusu olduğum <span class="hl">Duck&amp;Puff</span> markasında üretimden dijital pazarlamaya kadar tüm e-ticaret operasyonunu yönetiyorum. ERP (SAP, Logo) ve süreç analizi deneyimimle teknik ekip ile iş birimi arasında köprü kuruyorum.||At <span class="hl">Duck&amp;Puff</span>, the brand I founded, I run the whole e-commerce operation from production to digital marketing. With my ERP (SAP, Logo) and process analysis experience, I bridge technical teams and business units.]]</p>
+          </div>
+          <div class="hero-actions" style="justify-content:flex-start">
+            <a class="btn btn-primary" href="./contact.html"><span class="arr">{{i:arrow-right}}</span><span class="lbl">[[İletişime Geç||Get in Touch]]</span></a>
+            <a class="btn btn-outline" href="./projects.html"><span class="arr">{{i:arrow-right}}</span><span class="lbl">[[Projeler||Projects]]</span></a>
+          </div>
+        </div>
+
+        <div class="code-window reveal" aria-hidden="true">
+          <div class="dots"><span></span><span></span><span></span></div>
+<pre><code><span class="c-kw">const</span> <span class="c-var">developer</span> = {
+  <span class="c-key">name</span>: <span class="c-str">"Bora Kaan Aras"</span>,
+  <span class="c-key">role</span>: <span class="c-str">"Software Developer &amp; E-Commerce Founder"</span>,
+  <span class="c-key">skills</span>: {
+    <span class="c-prop">frontend</span>: [<span class="c-val">"React"</span>, <span class="c-val">"React Native"</span>, <span class="c-val">"TypeScript"</span>, <span class="c-val">"Tailwind"</span>],
+    <span class="c-prop">backend</span>: [<span class="c-val">"Firebase"</span>, <span class="c-val">"REST API"</span>, <span class="c-val">"SQL"</span>, <span class="c-val">"Python"</span>],
+    <span class="c-prop">commerce</span>: [<span class="c-val">"Shopify"</span>, <span class="c-val">"Shopier"</span>, <span class="c-val">"Meta Ads"</span>, <span class="c-val">"Google Ads"</span>],
+    <span class="c-prop">erp</span>: [<span class="c-val">"SAP"</span>, <span class="c-val">"Logo Tiger/Go3"</span>]
+  }
+};</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-center reveal">
+          {{i:code}}
+          <h2>[[Teknolojiler||Technologies]]</h2>
+        </div>
+        <div class="grid grid-4">
+          <div class="card tech reveal">
+            <div class="tech-head">{{i:palette}}<h3>[[Frontend &amp; Mobil||Frontend &amp; Mobile]]</h3></div>
+            <div class="tech-icons">
+              <span class="ti" data-name="JavaScript"><img src="./images/Logos/javascript-original.png" alt="JavaScript" /></span>
+              <span class="ti" data-name="TypeScript"><img src="./images/Logos/typescript.png" alt="TypeScript" /></span>
+              <span class="ti" data-name="React"><img src="./images/Logos/react.png" alt="React" /></span>
+              <span class="ti" data-name="React Native"><img src="./images/Logos/react.png" alt="React Native" /></span>
+              <span class="ti" data-name="Tailwind CSS"><img src="./images/Logos/tailwindcss-plain.png" alt="Tailwind CSS" /></span>
+            </div>
+          </div>
+          <div class="card tech reveal">
+            <div class="tech-head">{{i:server}}<h3>[[Backend &amp; Veri||Backend &amp; Data]]</h3></div>
+            <div class="tech-icons">
+              <span class="ti" data-name="Firebase"><img src="./images/Logos/firebase.png" alt="Firebase" /></span>
+              <span class="ti" data-name="Python"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" alt="Python" /></span>
+              <span class="ti" data-name="SQL"><span class="t-txt">SQL</span></span>
+              <span class="ti" data-name="REST API"><span class="t-txt">API</span></span>
+            </div>
+          </div>
+          <div class="card tech reveal">
+            <div class="tech-head">{{i:wrench}}<h3>[[Araçlar &amp; Tasarım||Tools &amp; Design]]</h3></div>
+            <div class="tech-icons">
+              <span class="ti" data-name="Git / GitHub"><img src="./images/Logos/git-plain.png" alt="Git" /></span>
+              <span class="ti" data-name="Figma"><img src="./images/Logos/figma-original.png" alt="Figma" /></span>
+              <span class="ti" data-name="Photoshop"><img src="./images/Logos/Photoshop.png" alt="Photoshop" /></span>
+              <span class="ti" data-name="Illustrator"><img src="./images/Logos/illustrator.png" alt="Illustrator" /></span>
+            </div>
+          </div>
+          <div class="card tech reveal">
+            <div class="tech-head">{{i:bag}}<h3>[[E-Ticaret &amp; ERP||E-Commerce &amp; ERP]]</h3></div>
+            <div class="tech-chips">
+              <span class="pill">Shopify</span><span class="pill">Shopier</span><span class="pill">Meta Ads</span>
+              <span class="pill">Google Ads</span><span class="pill">SAP</span><span class="pill">Logo Tiger/Go3</span>
+              <span class="pill">Active Directory</span><span class="pill">LAN / VPN</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-center reveal">
+          {{i:briefcase}}
+          <h2>[[Deneyimlerim||Experience]]</h2>
+          <p>[[Kariyer yolculuğumda üstlendiğim roller ve yaptığım işler.||The roles I've taken on and the work I've done along the way.]]</p>
+        </div>
+        <div class="timeline">
+          <div class="tl-item reveal">
+            <div class="tl-date"><span>{{i:calendar}}[[07/2025 - Devam Ediyor||07/2025 - Present]]</span></div>
+            <div class="card tl-card">
+              <span class="tl-date-m">{{i:calendar}}[[07/2025 - Devam Ediyor||07/2025 - Present]]</span>
+              <div class="tl-title">{{i:bag}}<h3>[[Kurucu &amp; E-Ticaret Operasyon Yöneticisi||Founder &amp; E-Commerce Operations Manager]]</h3></div>
+              <p class="tl-org">Duck&amp;Puff · [[Giyim Markası||Clothing Brand]]</p>
+              <ul>
+                <li>{{i:chevron}}<span>[[Kumaş tedarikçilerinden hammadde seçimi ve satın alması; anlaşmalı atölyeyle kesim, dikiş ve baskı planlaması; maliyet, kalite ve teslim takibi||Sourcing and buying fabric from suppliers; planning cutting, sewing and printing with a partner workshop; tracking cost, quality and delivery]]</span></li>
+                <li>{{i:chevron}}<span>[[Shopier üzerinde online mağaza kurulumu; ürün kataloğu, fiyatlandırma, ödeme ve sipariş akışının yapılandırılması||Setting up the online store on Shopier: product catalogue, pricing, payment and order flow]]</span></li>
+                <li>{{i:chevron}}<span>[[Meta Ads ve Google Ads'te kampanya kurgusu, hedef kitle segmentasyonu, bütçe yönetimi ve performans optimizasyonu||Campaign setup, audience segmentation, budgeting and performance optimisation on Meta Ads and Google Ads]]</span></li>
+                <li>{{i:chevron}}<span>[[Sipariş, stok, kargo, iade ve müşteri iletişimi dahil tüm satış operasyonu; satış verisine göre ürün ve fiyat kararları||Running the full sales operation, including orders, stock, shipping, returns and customer contact; making product and pricing decisions from sales data]]</span></li>
+              </ul>
+              <p class="tl-stack">Shopier · Meta Ads · Google Ads</p>
+            </div>
+          </div>
+
+          <div class="tl-item flip reveal">
+            <div class="tl-date"><span>{{i:calendar}}02/2025 - 06/2025</span></div>
+            <div class="card tl-card">
+              <span class="tl-date-m">{{i:calendar}}02/2025 - 06/2025</span>
+              <div class="tl-title">{{i:server}}<h3>[[IT Uzmanı &amp; Yazılım Geliştirici (Stajyer)||IT Specialist &amp; Software Developer (Intern)]]</h3></div>
+              <p class="tl-org">Dokare [[Yazılım &amp; Teknoloji||Software &amp; Technology]]</p>
+              <ul>
+                <li>{{i:chevron}}<span>[[Kuruma özel yazılım çözümleri, arayüz revizyonları ve test süreçlerinde görev aldım||Worked on custom software solutions, UI revisions and testing]]</span></li>
+                <li>{{i:chevron}}<span>[[Donanım, ağ ve yazılım altyapısındaki teknik sorunları giderdim||Resolved technical issues across hardware, network and software infrastructure]]</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="tl-item reveal">
+            <div class="tl-date"><span>{{i:calendar}}[[06/2024 - Devam Ediyor||06/2024 - Present]]</span></div>
+            <div class="card tl-card">
+              <span class="tl-date-m">{{i:calendar}}[[06/2024 - Devam Ediyor||06/2024 - Present]]</span>
+              <div class="tl-title">{{i:code}}<h3>Software Developer</h3></div>
+              <p class="tl-org">Freelance</p>
+              <ul>
+                <li>{{i:chevron}}<span>[[Mobil ve web uygulamalarının front-end, Firebase, veritabanı ve API entegrasyonlarını kurarak sistemlerin uyumlu çalışmasını sağladım||Built the front end, Firebase, database and API integrations of mobile and web apps so the whole system works together]]</span></li>
+                <li>{{i:chevron}}<span>[[App Store yayın süreçlerini yönettim; beta aşamasında kullanıcı geri bildirimlerini ve hata kayıtlarını analiz ederek iyileştirmeler yaptım||Managed App Store releases and improved apps by analysing user feedback and error logs during beta]]</span></li>
+              </ul>
+              <p class="tl-stack">React · React Native · Firebase · REST API</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-center reveal">
+          {{i:cap}}
+          <h2>[[Eğitim &amp; Sertifikalar||Education &amp; Certificates]]</h2>
+        </div>
+        <div class="grid grid-3">
+          <div class="card edu reveal">
+            {{i:cap}}
+            <div>
+              <h3>[[Bakırçay Üniversitesi||Bakırçay University]]</h3>
+              <p>[[Yüksek Lisans, Akıllı Sistemler Mühendisliği||MSc, Intelligent Systems Engineering]]</p>
+              <small>[[2025 - Devam Ediyor||2025 - Present]]</small>
+            </div>
+          </div>
+          <div class="card edu reveal">
+            {{i:cap}}
+            <div>
+              <h3>[[Akdeniz Üniversitesi||Akdeniz University]]</h3>
+              <p>[[Lisans, Yönetim Bilişim Sistemleri||BSc, Management Information Systems]]</p>
+              <small>2020 - 2024</small>
+            </div>
+          </div>
+          <div class="card edu reveal">
+            {{i:award}}
+            <div>
+              <h3>Software &amp; IT Internship</h3>
+              <p>Software Persona · [[Mobil, Web, SQL, UI/UX||Mobile, Web, SQL, UI/UX]]</p>
+              <small>[[İngilizce B2 · Almanca A2||English B2 · German A2]]</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>

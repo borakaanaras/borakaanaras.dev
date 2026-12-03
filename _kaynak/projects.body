@@ -1,0 +1,42 @@
+    <section class="page-head">
+      <div class="container narrow">
+        <h1>[[Projeler||Projects]]</h1>
+        <p>[[Fikirden ürüne taşıdığım uygulamalar ve kendi markam||Apps I've taken from idea to product, and my own brand]]</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container grid grid-3">
+        <article class="card project reveal">
+          <div class="project-media"><img src="./images/onearth-cover.jpg" alt="On Earth uygulama görseli" data-en-alt="On Earth app image" loading="lazy" /></div>
+          <div class="project-body">
+            <div class="tags"><span class="pill accent">App Store</span><span class="pill">[[Mobil||Mobile]]</span></div>
+            <h3>On Earth.</h3>
+            <p>[[Türkiye ve dünyadan şehirlerin tarihini, kültürünü ve gezilecek yerlerini sunan şehir rehberi ve keşif uygulaması. Fikirden App Store yayınına kadar tüm süreci yürüttüm.||A city guide and discovery app covering the history, culture and sights of cities in Türkiye and around the world. I ran everything from idea to App Store release.]]</p>
+            <div class="stack">React Native · Firebase</div>
+            <div class="app-links"><a href="https://apps.apple.com/tr/app/on-earth/id6753124126?l=tr" target="_blank" rel="noopener">App Store {{i:external}}</a><a href="https://github.com/borakaanaras/On-Earth" target="_blank" rel="noopener">{{i:github}}[[Projeyi Görüntüle||View Project]]</a></div>
+          </div>
+        </article>
+
+        <article class="card project reveal">
+          <div class="project-media"><img src="./images/duckandpuff-cover.jpg" alt="Duck&amp;Puff tişört çekimi" data-en-alt="Duck&amp;Puff t-shirt shoot" loading="lazy" style="object-position: center 30%" /></div>
+          <div class="project-body">
+            <div class="tags"><span class="pill accent">[[Kurucu||Founder]]</span><span class="pill">[[E-Ticaret||E-Commerce]]</span></div>
+            <h3>Duck&amp;Puff</h3>
+            <p>[[Kendi giyim markam. Kumaş seçimi ve satın alma, atölyede kesim-dikiş-baskı planlaması, Shopier mağaza kurulumu, Meta ve Google reklam kampanyaları, sipariş-stok-kargo-iade operasyonu: hepsi bende.||My own clothing brand. Fabric selection and purchasing, cut-sew-print planning with the workshop, the Shopier store, Meta and Google ad campaigns and the order, stock, shipping and returns operation: I handle all of it.]]</p>
+            <div class="stack">Shopier · Meta Ads · Google Ads</div>
+            <div class="app-links"><a href="https://www.behance.net/gallery/255059801/Duck-Puff-Portfolio" target="_blank" rel="noopener">{{i:behance}}[[Marka Portfolyosu||Brand Portfolio]]</a><a href="https://www.instagram.com/duckandpuff/" target="_blank" rel="noopener">{{i:instagram}}Instagram</a></div>
+          </div>
+        </article>
+
+        <article class="card project reveal">
+          <div class="project-media"><img src="./images/ondate.jpg" alt="On Date uygulama görseli" data-en-alt="On Date app image" loading="lazy" /></div>
+          <div class="project-body">
+            <div class="tags"><span class="pill accent">Beta</span><span class="pill">[[Mobil||Mobile]]</span><span class="pill">[[Sosyal||Social]]</span></div>
+            <h3>On Date.</h3>
+            <p>[[Kullanıcıların yakınlarındaki sosyal etkinlikleri keşfedebildiği, etkinliklere katılabildiği ve benzer ilgi alanlarına sahip kişilerle eşleşebildiği uygulama.||An app where people can discover social events nearby, join them and match with others who share their interests.]]</p>
+            <div class="app-links"><a href="https://testflight.apple.com/join/ya91xVwt" target="_blank" rel="noopener">TestFlight {{i:external}}</a><a href="https://github.com/borakaanaras/ondate" target="_blank" rel="noopener">{{i:github}}[[Projeyi Görüntüle||View Project]]</a></div>
+          </div>
+        </article>
+      </div>
+    </section>
